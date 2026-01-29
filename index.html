@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Silicon Solutions – Browser Security Consulting</title>
+  <meta name="description" content="Silicon Solutions provides cybersecurity consulting focused on browser security, privacy, and Concealbrowse™ secure browsing." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-gradient-to-b from-black via-slate-950 to-black text-slate-100">
+
+  <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+        Silicon <span class="text-emerald-400">Solutions</span>
+      </h1>
+      <p class="mt-6 text-xl text-slate-300">
+        Cybersecurity consulting focused on <strong>browser security</strong>, digital
+        anonymity, and protection against modern web-based threats.
+      </p>
+      <div class="mt-8 flex gap-4">
+        <a href="#concealbrowse" class="rounded-2xl px-8 py-4 text-lg bg-emerald-500 text-black font-medium">
+          Discover Concealbrowse
+        </a>
+        <a href="#contact" class="rounded-2xl px-8 py-4 text-lg border border-slate-600">
+          Request Assessment
+        </a>
+      </div>
+    </div>
+    <div class="relative flex justify-center">
+      <div class="absolute inset-0 bg-emerald-500/20 blur-3xl rounded-full"></div>
+      <i data-lucide="globe" class="w-52 h-52 text-emerald-400 relative"></i>
+    </div>
+  </section>
+
+  <section id="concealbrowse" class="bg-slate-950/80 py-24">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-semibold mb-6">
+          Concealbrowse™ Browser Security Platform
+        </h2>
+        <p class="text-slate-300 mb-6">
+          Concealbrowse delivers built-in connectivity and security directly through the browser,
+          giving users safe access to applications and data from anywhere while reducing risk
+          and simplifying control.
+        </p>
+        <div class="space-y-4">
+          <p>• Secure browser access across any device and network</p>
+          <p>• Replaces traditional VPN and VDI complexity</p>
+          <p>• Zero Trust access enforced inside the browser</p>
+          <p>• Anonymous, attribution-safe browsing for investigations and research</p>
+          <p>• Real-time protection against malicious sites and phishing</p>
+          <p>• Built-in data loss prevention to stop sensitive leaks</p>
+        </div>
+      </div>
+      <div class="relative flex justify-center">
+        <div class="absolute inset-0 bg-emerald-500/20 blur-3xl rounded-full"></div>
+        <i data-lucide="eye-off" class="w-48 h-48 text-emerald-400 relative"></i>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-slate-950 py-24" id="contact">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-semibold mb-8">About Silicon Solutions</h2>
+      <p class="text-slate-300 text-lg mb-6">
+        Silicon Solutions is a cybersecurity consulting firm specializing in browser security,
+        privacy-focused architectures, and exposure reduction for modern web-based threats.
+      </p>
+      <p class="text-slate-400 mb-10">
+        Vendor-agnostic, strategy-driven consulting focused on Zero Trust and secure browsing.
+      </p>
+      <h3 class="text-xl font-medium mb-4">Contact Us</h3>
+      <p>enquiries@siliconsolutions.io</p>
+      <p>021 531 8755</p>
+    </div>
+  </section>
+
+  <footer class="py-10 text-center text-slate-500">
+    <p>© <span id="year"></span> Silicon Solutions. All rights reserved.</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
